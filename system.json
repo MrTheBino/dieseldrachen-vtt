@@ -23,10 +23,10 @@
       "flags": {}
     }
   ],
-  "version": "13.2.6",
+  "version": "14.0.0",
   "compatibility": {
     "minimum": "13",
-    "verified": "13"
+    "verified": "14"
   },
   "esmodules": [
     "module/dieseldrachen-vtt.mjs"

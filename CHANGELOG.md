@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 14.0.0
+- Foundry14 compatible
+  
 ## 13.2.5
 - fixed setting character token images
   
